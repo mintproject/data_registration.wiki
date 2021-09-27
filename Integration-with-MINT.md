@@ -13,11 +13,13 @@ Data Transformation -> Data Registration -> Model Execution -> Data Registration
 # User Stories
 
 
-- The ensemble manager can call the data registration script. The ensemble is going to pass a list of *path* to the files and *dataset_id*.
+- The ensemble manager (who does the execution) can call the data registration script. The ensemble is going to pass a list of *path* to the files and *dataset_id*.
+- The files are published as resources on the Data Catalog
 
 ```bash
 $ python <the_script> --dataset-id <id> [files...]
 ```
+
 The files are local paths and not URLs. (yet)
 **The script can read files**
 

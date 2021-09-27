@@ -33,3 +33,4 @@ Define what will be done and what will not be done as part of this project.
 - Extraction of geospatial and temporal information for NetCDF files
 - If the dataset doesn't exist, creation of the dataset and Extraction of svo for NetCDF files.
 - Registration of the resources.
+- The dataset id is a parameter. The Data Registration should not generate it

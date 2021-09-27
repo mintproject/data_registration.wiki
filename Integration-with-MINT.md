@@ -35,7 +35,9 @@ In this case the parameters for geospatial, temporal and variable will be contai
 ### Requirements
 
 
-- Extraction of geospatial and temporal information for NetCDF files
+- Extraction of geospatial and temporal information for NetCDF files - Done
 - If the dataset doesn't exist, creation of the dataset and Extraction of svo for NetCDF files.
+- Register the variables in the data catalog of the variables do not already exist.
 - Registration of the resources.
+* For Topoflow, one folder output is a dataset with each file represented as a resource. 
 - The dataset id is a parameter. The Data Registration should not generate it

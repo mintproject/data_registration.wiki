@@ -12,8 +12,9 @@ Data Download (Data/update) -> Data registration (update registration) -> Data T
 - The ensemble manager (who does the execution) can call the data registration script. The ensemble is going to pass a list of *path* to the files and *dataset_id*.
 - The files are published as resources on the Data Catalog
 
+
 ```bash
-$ python <the_script> --dataset-id <id> [files...]
+$ python <the_script> --dataset-id <id> [file(s)] [geospatial] [temporal] [variable]
 ```
 
 The files are local paths and not URLs. (yet)
@@ -24,7 +25,12 @@ The files are local paths and not URLs. (yet)
 Define what will be done and what will not be done as part of this project.  
 
 - Extraction of geospatial and temporal information for NetCDF files
+
+In this case the parameters for geospatial, temporal and variable will be contained in the NetCDF file. 
+
 - Registration for other formats will be without the previous extraction
+* Ensemble manager will need to pass the necessary information (geo/temporal) to the registration script. 
+* Model catalog will need to pass information about the variables to the registration script. 
 
 ### Requirements
 

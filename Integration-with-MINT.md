@@ -5,7 +5,7 @@
 # User Stories
 
 
-- The ensemble manager can call the data registration script. The ensemble is going to pass *path* to the file and *dataset_id*
+- The ensemble manager can call the data registration script. The ensemble is going to pass a list of *path* to the files and *dataset_id*.
 
 ```bash
 $ python <the_script> --dataset-id <id> [files...]
@@ -23,4 +23,5 @@ Define what will be done and what will not be done as part of this project.
 
 
 - Extraction of geospatial and temporal information for NetCDF files
--  If the dataset doesn't exist, creation of the dataset and Extraction of svo for NetCDF files.
+- If the dataset doesn't exist, creation of the dataset and Extraction of svo for NetCDF files.
+- Registration of the resources.

@@ -14,7 +14,7 @@ Data Download (Data/update) -> Data registration (update registration) -> Data T
 
 
 ```bash
-$ python <the_script> --dataset-id <id> [file(s)] [geospatial] [temporal] [variable]
+$ python <the_script> --dataset-id <id> [file(s)] [geospatial] [temporal] [variables] [variable IDs]
 ```
 
 The files are local paths and not URLs. (yet)

@@ -10,8 +10,8 @@
 ```bash
 $ python <the_script> --dataset-id <id> [files...]
 ```
-
-**The script can read files **
+The files are local paths and not URLs. (yet)
+**The script can read files**
 
 # Scope
 

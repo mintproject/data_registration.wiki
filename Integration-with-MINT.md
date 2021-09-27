@@ -24,7 +24,7 @@ The files are local paths and not URLs. (yet)
 
 Define what will be done and what will not be done as part of this project.  
 
-- Extraction of geospatial and temporal information for NetCDF files
+- Extraction of geospatial and temporal information + variables for NetCDF files
 
 In this case the parameters for geospatial, temporal and variable will be contained in the NetCDF file. 
 
